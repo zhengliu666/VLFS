@@ -1,0 +1,37 @@
+--- Environment -------------------------------------------------------
+   1025.0000000      ! RHO               ! KG/M**3
+      9.8100004      ! G                 ! M/S**2
+     58.5000000      ! DEPTH             ! M
+0.     0.   ! XEFF YEFF         ! M
+--- Description of floating bodies ----------------
+           1      ! Number of bodies
+--- Body 1 ------
+.\bem_run\Mesh\body1.dat    ! Name of mesh file
+         440         110    ! Number of points and number of panels
+6    ! Number of degrees of freedom
+1 1. 0. 0.       0.0000000      0.0000000      0.5000000    ! Surge
+1 0. 1. 0.       0.0000000      0.0000000      0.5000000    ! Sway
+1 0. 0. 1.       0.0000000      0.0000000      0.5000000    ! Heave
+2 1. 0. 0.       0.0000000      0.0000000      0.5000000    ! Roll
+2 0. 1. 0.       0.0000000      0.0000000      0.5000000    ! Pitch
+2 0. 0. 1.       0.0000000      0.0000000      0.5000000    ! Yaw
+6     ! Number of resulting generalised forces
+1 1. 0. 0.       0.0000000      0.0000000      0.5000000    ! Fx
+1 0. 1. 0.       0.0000000      0.0000000      0.5000000    ! Fy
+1 0. 0. 1.       0.0000000      0.0000000      0.5000000    ! Fz
+2 1. 0. 0.       0.0000000      0.0000000      0.5000000    ! Mx
+2 0. 1. 0.       0.0000000      0.0000000      0.5000000    ! My
+2 0. 0. 1.       0.0000000      0.0000000      0.5000000    ! Mz
+0   ! Number of lines of additional information
+--- Load cases to be solved ---------------------
+           0          10    ! Number of wave frequencies, minmax and individual (rad/s)
+      0.5000000      1.5000000      1.4333881      1.0135536      0.8273324      0.7151297      0.6362790      0.5754061      0.5256595      0.4836186      0.4473731      0.4157289
+          32           0    ! Number of wave directions, minmax and individual (degrees)
+      0.0000000    348.7500000
+--- Post processing ----------------------
+1  0.1     10.     ! IRF   ! IRF calculation (0 for no calc), time step and duration\n
+0                  ! Show pressure
+0	0.	180.        ! Kochin function   ! Number of directions of calculation (0 for no calc), Min and Max (degrees)
+0 0 0 0    ! Free surface elevation  ! Number of points in x direction (0 for no calc) and y direction and dimensions of domain in x and y direction
+     19.8305321          64          50      ! Cylindrical surface     ! Radius (0 for no calc), Number of points in theta direction, Number of points in z direction
+--- End of file ---------------------------------------------------

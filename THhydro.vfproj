@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VisualStudioProject ProjectCreator="Intel Fortran" Keyword="Console Application" Version="11.0" ProjectIdGuid="{966A3ADA-093E-4C23-BD98-26BCF0BA061E}">
+	<Platforms>
+		<Platform Name="Win32"/>
+		<Platform Name="x64"/>
+	</Platforms>
+	<Configurations>
+		<Configuration Name="Debug|Win32" UseCompiler="ifortCompiler">
+			<Tool Name="VFFortranCompilerTool" SuppressStartupBanner="true" DebugInformationFormat="debugEnabled" Optimization="optimizeDisabled" Preprocess="preprocessYes" WarnInterfaces="true" Traceback="true" BoundsCheck="true" RuntimeLibrary="rtMultiThreadedDebug" Interfaces="true"/>
+			<Tool Name="VFLinkerTool" LinkIncremental="linkIncrementalNo" SuppressStartupBanner="true" GenerateDebugInformation="true" SubSystem="subSystemConsole" StackReserveSize="524288000"/>
+			<Tool Name="VFResourceCompilerTool"/>
+			<Tool Name="VFMidlTool" SuppressStartupBanner="true"/>
+			<Tool Name="VFCustomBuildTool"/>
+			<Tool Name="VFPreLinkEventTool"/>
+			<Tool Name="VFPreBuildEventTool"/>
+			<Tool Name="VFPostBuildEventTool"/>
+			<Tool Name="VFManifestTool" SuppressStartupBanner="true"/>
+		</Configuration>
+		<Configuration Name="Release|Win32" UseCompiler="ifortCompiler" DeleteExtensionsOnClean="*.cod;*__genmod.*;*.obj;*.mod;*.pdb;*.asm;*.lst;*.map;*.dyn;*.dpi;*.tmp;*.log;*.ilk;*.lib;$(TargetPath)">
+			<Tool Name="VFFortranCompilerTool" SuppressStartupBanner="true"/>
+			<Tool Name="VFLinkerTool" LinkIncremental="linkIncrementalNo" SuppressStartupBanner="true" SubSystem="subSystemConsole" StackReserveSize="524288000"/>
+			<Tool Name="VFResourceCompilerTool"/>
+			<Tool Name="VFMidlTool" SuppressStartupBanner="true"/>
+			<Tool Name="VFCustomBuildTool"/>
+			<Tool Name="VFPreLinkEventTool"/>
+			<Tool Name="VFPreBuildEventTool"/>
+			<Tool Name="VFPostBuildEventTool"/>
+			<Tool Name="VFManifestTool" SuppressStartupBanner="true"/>
+		</Configuration>
+		<Configuration Name="Debug|x64" UseCompiler="ifxCompiler">
+			<Tool Name="VFFortranCompilerTool" SuppressStartupBanner="true" DebugInformationFormat="debugEnabled" Optimization="optimizeDisabled" Preprocess="preprocessYes" WarnInterfaces="true" Traceback="true" BoundsCheck="true" RuntimeLibrary="rtMultiThreadedDebug" Interfaces="true"/>
+			<Tool Name="VFLinkerTool" LinkIncremental="linkIncrementalNo" SuppressStartupBanner="true" GenerateDebugInformation="true" SubSystem="subSystemConsole" StackReserveSize="524288000"/>
+			<Tool Name="VFResourceCompilerTool"/>
+			<Tool Name="VFMidlTool" SuppressStartupBanner="true" TargetEnvironment="midlTargetAMD64"/>
+			<Tool Name="VFCustomBuildTool"/>
+			<Tool Name="VFPreLinkEventTool"/>
+			<Tool Name="VFPreBuildEventTool"/>
+			<Tool Name="VFPostBuildEventTool"/>
+			<Tool Name="VFManifestTool" SuppressStartupBanner="true"/>
+		</Configuration>
+		<Configuration Name="Release|x64" UseCompiler="ifxCompiler" DeleteExtensionsOnClean="*.cod;*__genmod.*;*.obj;*.mod;*.pdb;*.asm;*.lst;*.map;*.dyn;*.dpi;*.tmp;*.log;*.ilk;*.lib;$(TargetPath)">
+			<Tool Name="VFFortranCompilerTool" SuppressStartupBanner="true"/>
+			<Tool Name="VFLinkerTool" LinkIncremental="linkIncrementalNo" SuppressStartupBanner="true" SubSystem="subSystemConsole" StackReserveSize="524288000"/>
+			<Tool Name="VFResourceCompilerTool"/>
+			<Tool Name="VFMidlTool" SuppressStartupBanner="true" TargetEnvironment="midlTargetAMD64"/>
+			<Tool Name="VFCustomBuildTool"/>
+			<Tool Name="VFPreLinkEventTool"/>
+			<Tool Name="VFPreBuildEventTool"/>
+			<Tool Name="VFPostBuildEventTool"/>
+			<Tool Name="VFManifestTool" SuppressStartupBanner="true"/>
+		</Configuration>
+	</Configurations>
+	<Files>
+		<Filter Name="Header Files" Filter="fi;fd"/>
+		<Filter Name="Resource Files" Filter="rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe"/>
+		<Filter Name="Source Files" Filter="f90;for;f;fpp;ftn;def;odl;idl">
+			<Filter Name="BEM Common files">
+				<File RelativePath=".\BEM\Common\Environment.f90"/>
+				<File RelativePath=".\BEM\Common\Identification.f90"/>
+				<File RelativePath=".\BEM\Common\Mesh.f90"/>
+				<File RelativePath=".\BEM\Common\Results.f90"/>
+			</Filter>
+			<Filter Name="BEM Mesh files">
+				<File RelativePath=".\BEM\Mesh\calCol.f90"/>
+				<File RelativePath=".\BEM\Mesh\coque.f90"/>
+				<File RelativePath=".\BEM\Mesh\ExMaillage.f90"/>
+				<File RelativePath=".\BEM\Mesh\hydre.f90"/>
+				<File RelativePath=".\BEM\Mesh\Mailleur.f90"/>
+				<File RelativePath=".\BEM\Mesh\pmesh.f90"/>
+			</Filter>
+			<Filter Name="BEM postProcessor">
+				<File RelativePath=".\BEM\postProcessor\Compute_RAOs.f90"/>
+				<File RelativePath=".\BEM\postProcessor\IRF.f90"/>
+				<File RelativePath=".\BEM\postProcessor\Plot_WaveElevation.f90"/>
+				<File RelativePath=".\BEM\postProcessor\POSTMAIN.f90"/>
+			</Filter>
+			<Filter Name="BEM Preprocessor">
+				<File RelativePath=".\BEM\Preprocessor\Integration.f90"/>
+				<File RelativePath=".\BEM\Preprocessor\PreBodyConditions.f90"/>
+				<File RelativePath=".\BEM\Preprocessor\PREMAIN.f90"/>
+				<File RelativePath=".\BEM\Preprocessor\PreMesh.f90"/>
+			</Filter>
+			<Filter Name="BEM RUN">
+				<File RelativePath=".\BEM\Run\BEMMAIN.f90"/>
+				<File RelativePath=".\BEM\Run\FloatingBody.f90"/>
+				<File RelativePath=".\BEM\Run\NemohRun.f90"/>
+				<File RelativePath=".\BEM\Run\Panel.f90"/>
+				<File RelativePath=".\BEM\Run\PullResult.f90"/>
+			</Filter>
+			<Filter Name="BEM Solver">
+				<File RelativePath=".\BEM\Solver\ALLOCATE_DATA.f90"/>
+				<File RelativePath=".\BEM\Solver\BODYCONDITIONS.f90"/>
+				<File RelativePath=".\BEM\Solver\COM_VAR.f90"/>
+				<File RelativePath=".\BEM\Solver\COMPUTE_GREEN_FD.f90"/>
+				<File RelativePath=".\BEM\Solver\COMPUTE_GREEN_FREESURFACE.f90"/>
+				<File RelativePath=".\BEM\Solver\COMPUTE_GREEN_INFD.f90"/>
+				<File RelativePath=".\BEM\Solver\COMPUTE_KOCHIN.f90"/>
+				<File RelativePath=".\BEM\Solver\COMPUTE_POTENTIAL_DOMAIN.f90"/>
+				<File RelativePath=".\BEM\Solver\DEALLOCATE_DATA.f90"/>
+				<File RelativePath=".\BEM\Solver\ELEMENTARY_FNS.f90"/>
+				<File RelativePath=".\BEM\Solver\INITIALIZATION.f90"/>
+				<File RelativePath=".\BEM\Solver\M_SOLVER.f90"/>
+				<File RelativePath=".\BEM\Solver\OUTPUT.f90"/>
+				<File RelativePath=".\BEM\Solver\PREPARE_MESH.f90"/>
+				<File RelativePath=".\BEM\Solver\SOLMAIN.f90"/>
+				<File RelativePath=".\BEM\Solver\SOLVE_BEM.f90"/>
+				<File RelativePath=".\BEM\Solver\SOLVE_BEM_FD_DIRECT.f90"/>
+				<File RelativePath=".\BEM\Solver\SOLVE_BEM_INFD_DIRECT.f90"/>
+			</Filter>
+			<Filter Name="FEM">
+				<File RelativePath=".\FEM\Stiff\Elements.f90"/>
+				<File RelativePath=".\FEM\Run\FEMMAIN.f90"/>
+				<File RelativePath=".\FEM\Stiff\FEMStiff.f90"/>
+			</Filter>
+			<Filter Name="Interaction">
+				<File RelativePath=".\BEM\Interaction\fourier.f90"/>
+				<File RelativePath=".\BEM\Interaction\HydrobodyCalc.f90"/>
+				<File RelativePath=".\BEM\Interaction\icamax.f"/>
+				<File RelativePath=".\BEM\Interaction\InterMain.f90"/>
+				<File RelativePath=".\BEM\Interaction\linear_sol.f90"/>
+				<File RelativePath=".\BEM\Interaction\scabs1.f"/>
+				<File RelativePath=".\BEM\Interaction\special.f90"/>
+				<File RelativePath=".\BEM\Interaction\WaveField.f90"/>
+			</Filter>
+			<File RelativePath=".\Main.f90"/>
+		</Filter>
+	</Files>
+	<Globals/>
+</VisualStudioProject>
