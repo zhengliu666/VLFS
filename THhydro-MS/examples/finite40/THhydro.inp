@@ -1,0 +1,24 @@
+--- Environment ---
+1025  ! rho, kg/m**3
+9.81  ! g, m/s**2
+58.5
+0.	0.  ! xeff yeff, m
+--- floating body ---
+1	  ! Number of bodies
+--- Body 1 ---
+mesh\mesh1.dat   ! Mesh file path
+793  720   ! nPoints and nPanels
+30   ! Num of modes
+30   ! Num of forces calculated
+0   ! Line num of additional information
+--- Load cases ---
+0 10
+0.5 1.5 1.433388152402 1.013558482636 0.827567035643 0.716694076201 0.641030669383 0.585178262789 0.541769797640 0.506779241318 0.477796050801 0.453277133269
+4 0   ! Num of wave directions, minmax and individual
+0 90 
+--- Post processing ---
+0 0.1 10.
+0				! Show pressure
+0	0.	180.	! Kochin function. Num of directions of calculation, Min and Max (degrees)
+0 0 100 100
+---

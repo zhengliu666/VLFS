@@ -1,0 +1,6 @@
+0				! Indiq_solver
+20				! IRES
+5.E-07				! TOL_GMRES
+100				! MAXIT
+1				! Sav_potential
+
