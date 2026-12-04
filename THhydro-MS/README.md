@@ -25,4 +25,4 @@ python verify.py all
 
 ## 来源、修改与授权
 
-Nemoh 继承部分的版权、归属及条款见 NOTICE.txt、LICENSES/Nemoh-Apache-2.0.txt；模块对应与第三方数值例程见 SOURCE_ORIGINS.md 和 THIRD_PARTY.md。课题组已同意公开本版源码，自有贡献的许可证尚未指定。
+THhydro-MS自有代码著作权人：陶慕轩、王晓强、刘政。自有代码按[Apache License 2.0](LICENSE)发布。继承的Nemoh 2.0系列代码保留其原版权及[归属声明](NOTICE.txt)。第三方数值例程遵循各自的许可条款，详见[第三方许可说明](THIRD_PARTY.md)和[模块来源对照](SOURCE_ORIGINS.md)。

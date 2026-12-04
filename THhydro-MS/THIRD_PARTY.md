@@ -17,7 +17,7 @@ THhydro-MS 的水动力实现继承自法国南特中央理工学院 LHEEA 的 N
 
 ### 许可证
 
-Nemoh 2.0 系列继承部分的项目级许可证为 Apache License 2.0。官方 LICENSE、NOTICE 和课题组历史快照内的版权头相互印证。本版本已给对应文件补入旧版归属声明及修改说明，并附 Nemoh 许可证与 NOTICE。后续官方 v3.0 改用 GPLv3。课题组已同意公开本版源码，自有贡献的许可证尚未指定；第三方例程保留各自条款。
+Nemoh 2.0 系列继承部分的项目级许可证为 Apache License 2.0。官方 LICENSE、NOTICE 和课题组历史快照内的版权头相互印证。本版本已给对应文件补入旧版归属声明及修改说明，并附 Nemoh 许可证与 NOTICE。后续官方 v3.0 改用 GPLv3。THhydro-MS自有代码的著作权人为陶慕轩、王晓强、刘政，自有代码按[Apache License 2.0](LICENSE)发布。下列第三方例程保留各自条款。
 
 [Nemoh 旧版 LICENSE](https://github.com/LHEEA/Nemoh/blob/c903d3ffcddc0ceddbffacb4dbc7a5e2d8435ca1/LICENSE.txt) · [旧版 NOTICE](https://github.com/LHEEA/Nemoh/blob/22ff60c06a4cf5f020c761d65cf864e3812f35da/NOTICE.txt) · [Apache-2.0 第4节](https://www.apache.org/licenses/LICENSE-2.0#redistribution) · [官方 v3.0 说明](https://lheea.gitlab.io/Nemoh/introduction.html)
 
